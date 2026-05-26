@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+
+# outputs
+runs/
+output_videos/
+input_videos/
+
+# model files
+*.pt
+*.pth
+models/
+
+# pickle files
+*.pkl
+
+# datasets / training data
+training_ball_detector_training/tennis-ball-detection-6/
+
+# cache
+*.cache
